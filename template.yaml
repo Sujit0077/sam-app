@@ -1,0 +1,15 @@
+Resources:
+  SendOtpFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: hello-world/
+      Handler: sendOtp.lambdaHandler
+      Runtime: nodejs24.x
+      MemorySize: 128
+      Timeout: 10
+      Events:
+        SendOtpApi:
+          Type: Api
+          Properties:
+            Path: /auth/send-otp
+            Method: post

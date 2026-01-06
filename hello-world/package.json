@@ -1,0 +1,15 @@
+{
+  "name": "hello_world",
+  "version": "1.0.0",
+  "description": "SAM Lambda function for send-otp",
+  "main": "sendOtp.js",
+  "author": "Sujit",
+  "license": "MIT",
+  "scripts": {
+    "start": "sam local start-api --docker-network sam-network",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1693.0"
+  }
+}
